@@ -28,6 +28,7 @@ public class FirstServlet extends HttpServlet {
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 		
 		doGet(request, response);
+		
 	}
 }
 // hp <hp@DESKTOP-13JLBRJ>
